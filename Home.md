@@ -16,8 +16,6 @@ Welcome to the SERVO_Mini_MT6580 detailed guide!
 
 🔐 Magisk Manager APK
 
-A cat beside you for moral support 🐈
-
 📦 Step 1: Set Up the Tools
 1. Install dependencies:
 Open Terminal:
